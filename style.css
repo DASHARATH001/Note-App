@@ -1,0 +1,118 @@
+body{
+  background-color: #f2f3f7;
+ font-family: 'Poppins', sans-serif;
+}
+
+.sidebar{
+  width: 240px;
+  height: 100vh;
+  background: #fff;
+  border-right: 1px solid #dedede;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Poppins', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6{
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+}
+
+.note-card p{
+  font-weight: 400;
+  font-size: 14px;
+}
+
+#img:hover{
+ transform: translateY(-10px)
+}
+
+.side-links li{
+  padding: 10px 0;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.side-links li:hover{
+  color: blue;
+}
+
+.upgrade{
+  text-align: center;
+  background: #eef1ff;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.folder-card{
+  background:#fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: 0.25;
+  color: black;
+}
+
+.folder-card:hover{
+  transform: translateX(-5px);
+}
+
+.soft-blue{
+  background:#BDE8F5;
+}
+
+.soft-pink{
+  background: #e4bd9c;
+}
+
+.soft-yellow{
+  background: #a7c0e4;
+ 
+}
+
+.add-folder{
+  text-align: center;
+  border: 2px dashed #bbb;
+}
+
+.note-card{
+  position: relative;
+  border-radius: 15px;
+  padding: 20px;
+  min-height: 170px;
+  color: #222;
+  background: #fff;
+  box-shadow: 0 4px 15px rgba(0, 0,0, 0.08);
+}
+
+.note-actions{
+  position: absolute;
+  right: 15px;
+  top: 10px;
+}
+
+.note-actions i{
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.note-actions i:hover{
+  color: #81d6d5;
+}
+
+.bg-yellow{
+  background: #006f5a;
+  color: rgb(221, 212, 212);
+}
+
+.bg-red{
+  background: #004877;
+  color: white;
+}
+
+.bg-blue{
+  background: #34284f;
+   color: white;
+}
+
+
